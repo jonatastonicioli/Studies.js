@@ -1,0 +1,7 @@
+tipos de dados
+
+-number (int, float )
+-string
+-boolean
+-empty values
+-object
